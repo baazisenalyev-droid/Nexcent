@@ -76,7 +76,8 @@ header > .container{
     color: var(--neutral-white) 
 }
 .hero{
-    padding: 96px 0 ;
+    background: var(--neutral-silver);
+    padding: 96px 0  ;
 }
 .hero > .container{
     display: flex;
@@ -99,12 +100,14 @@ header > .container{
     line-height: 150%;
     color: var(--neutral-grey);
 }
-.hero__right{
-   
-}
+
 .hero__img{
     object-fit: cover;
     object-position: center;
     width: 100%;
     height: 100%;
+}
+/* clients */
+.clients{
+    padding: 40px 0;
 }
